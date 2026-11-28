@@ -4,7 +4,7 @@ int main()
 {
     int n = 5;
     int arr[5]={1,2,3,4,5};
-    int maxSum = INT16_MIN;
+    int maxSum = INT_MIN;
     for (int start = 0; start < n; start++)
     {
         int currentSum = 0;
