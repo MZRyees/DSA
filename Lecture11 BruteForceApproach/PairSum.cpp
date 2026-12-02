@@ -17,8 +17,8 @@ vector<int>PairSum(vector<int> nums,int target){
 }
 int main()
 {
-        vector<int>nums = {1,2,3,4,5};
-        int target = 5;
+        vector<int>nums = {2,7,11,15};
+        int target = 13;
         vector<int>Ans = PairSum(nums, target);
         cout<<Ans[0] <<","<<Ans[1]<<endl;
         return 0;
