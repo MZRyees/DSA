@@ -13,8 +13,18 @@ using namespace std;
     }
     else freq--;
   }
+  //  int count =0;
+  //  for(int val: nums){
+  //   if(val == ans){
+  //     count++;
+  //   }
+  // }
+  //  if(count>n/2)
+  //   return ans;
+  //  else
+  //  return -1;
    return ans;
- }
+ } 
 int main()
 {
         vector<int>nums = {2,2,3,3,1,1,3,1,3,2,3,2};
