@@ -1,37 +1,36 @@
 #include<iostream>
 using namespace std;
-
 class Node{
   public:
-  char data;
-    Node *nex_ptr;
+    char data;
+    Node *next_ptr;
      Node (char x){
        data = x;
-       nex_ptr = NULL;
+       next_ptr = NULL;
      }
 };
 
 class  linked_list{
   Node *str_ptr;
-  Node *end_ptr;
+  // Node *end_ptr;
   public:
      linked_list(){
        str_ptr = NULL;
-       end_ptr = NULL;
+      //  end_ptr = NULL;
      }
      void Inser_at_start(char y){
        Node *node_1 = new Node(y);// pointing A | pointing B |pointing C
        if(str_ptr == NULL){
          str_ptr = node_1;// pointing A |
-         end_ptr = node_1;// pointing A |
+        //  end_ptr = node_1;// pointing A |
        }
        else {
-         node_1->nex_ptr = str_ptr; // this new pointer will point --> pointing start (A's node); and start pointer will point this new one.//this new pointer will point --> pointing start (A's node); and start pointer will point this new one
+         node_1->next_ptr = str_ptr; // this new pointer will point --> pointing start (A's node); and start pointer will point this new one.//this new pointer will point --> pointing start (A's node); and start pointer will point this new one
          str_ptr = node_1;  
        }
      }
      void print(){
-       for (Node *i = str_ptr; i != NULL; i = i->nex_ptr){
+       for (Node *i = str_ptr; i  != NULL; i = i->next_ptr){
          cout << i->data << " <-- ";
        }
      }
