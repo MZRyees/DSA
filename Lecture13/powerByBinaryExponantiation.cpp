@@ -1,18 +1,25 @@
 #include<iostream>
 using namespace std;
+
 int main(){
-  long binForm;
-  double ans =1;
+  long long n;
   double x;
-  cout<<"Enter any Binary Digit:";
-  cin>>binForm>>x;
-  while (binForm>0)
-  {
-    if(binForm%2==1){
-      ans*=x;
+  cout << "Enter base and exponent: ";
+  cin >> x >> n;
+
+  bool negative = n < 0;
+  if (negative) n = -n;
+
+  double ans = 1;
+  while (n > 0) {
+    if (n % 2 == 1) {
+      ans *= x;
     }
-    x*=x;
-    binForm/=2;
+    x *= x;
+    n /= 2;
   }
-  cout<<"YOur answer is:"<<ans<<endl;
+  if (negative) ans = 1 / ans;
+
+  cout << "Your answer is: " << ans << endl;
+  return 0;
 }
